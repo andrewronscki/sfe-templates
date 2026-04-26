@@ -92,4 +92,4 @@ Formato: **Como** `<ator>` **quero** `<ação>` **para** `<benefício>`.
 
 ---
 
-> **Próximo passo**: após aprovar a spec funcional, criar a [Spec Técnica](./_TEMPLATE-spec-tecnica.md).
+> **Próximo passo**: após aprovar a spec funcional, criar a [Spec Técnica](./TEMPLATE-spec-tecnica.md).

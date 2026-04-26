@@ -2,7 +2,7 @@
 
 > **O que é?** Registro de uma **decisão arquitetural** significativa, com contexto, alternativas avaliadas e consequências aceitas.
 > Um ADR é **imutável**: quando uma decisão muda, crie um novo ADR que substitui o anterior (marque o antigo como 🔁 Substituído).
-> Use em conjunto com a [RFC](./TEMPLATE-RFC.md), a [spec técnica](./specs/_TEMPLATE-spec-tecnica.md) e o [plano de implementação](./specs/_TEMPLATE-plano.md).
+> Use em conjunto com a [RFC](./TEMPLATE-RFC.md), a [spec técnica](./TEMPLATE-spec-tecnica.md) e o [plano de implementação](./TEMPLATE-plano.md).
 
 **Data:** <DD/MM/AAAA>
 **Status:** <🔄 Proposto | 👀 Em Revisão | ✅ Aceito | ⚠️ Depreciado | ❌ Rejeitado | 🔁 Substituído pelo ADR-XXX>
@@ -212,7 +212,7 @@ Este ADR deve ser **revisitado** se:
 ## 9. Referências
 
 - [RFC – <Nome da Iniciativa>](./TEMPLATE-RFC.md)
-- [Spec técnica – <Feature>](./specs/_TEMPLATE-spec-tecnica.md)
+- [Spec técnica – <Feature>](./TEMPLATE-spec-tecnica.md)
 - [ADR-XXX – <Decisão relacionada>](./adrs/ADR-XXX-<topico>.md)
 - [Documentação oficial de <tecnologia escolhida>](https://<url>)
 - [Artigo / benchmark / post de referência](https://<url>)

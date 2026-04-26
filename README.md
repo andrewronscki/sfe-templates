@@ -55,9 +55,7 @@ Recomendado para **primeira leitura** e material de aula. Usa uma feature univer
 
 Exemplo mais denso, aplicado ao **wallet-api** com DDD + Clean Architecture, EventEmitter, idempotência, auditoria. Bom como segundo material depois que o aluno entende o fluxo.
 
-- [`_EXEMPLO-operation-transfer-funcional.md`](./_EXEMPLO-operation-transfer-funcional.md)
-- [`_EXEMPLO-operation-transfer-tecnica.md`](./_EXEMPLO-operation-transfer-tecnica.md)
-- [`_EXEMPLO-operation-transfer-plano.md`](./_EXEMPLO-operation-transfer-plano.md)
+> Em elaboração nesta versão do repositório (sem arquivos publicados nesta pasta).
 
 ---
 
@@ -139,9 +137,9 @@ O **plano** também vira outro: em MVC os passos podem ser "Model → Service �
 
 ## 7. Usando com agentes IA
 
-- **Cursor rule** em [`.cursor/rules/sdd-workflow.mdc`](../../.cursor/rules/sdd-workflow.mdc) — força o agente a consultar as specs antes de codar.
-- **Cursor skill** em [`.cursor/skills/sdd-workflow/SKILL.md`](../../.cursor/skills/sdd-workflow/SKILL.md).
-- **Claude skill** em [`.claude/skills/sdd-workflow/`](../../.claude/skills/sdd-workflow/) (formato Anthropic, com `reference.md`, `examples.md` e script).
+- **Cursor rule** em [`.cursor/rules/sdd-workflow.mdc`](../.cursor/rules/sdd-workflow.mdc) — força o agente a consultar as specs antes de codar.
+- **Cursor skill** em [`.cursor/skills/sdd-workflow/SKILL.md`](../.cursor/skills/sdd-workflow/SKILL.md).
+- **Claude skill** em [`.claude/skills/sdd-workflow/`](../.claude/skills/sdd-workflow/) (formato Anthropic, com `reference.md`, `examples.md` e script).
 - **Codex (prompt de sessão)**: use um prompt inicial para forçar workflow spec-first antes de qualquer implementação.
 
 ### 7.1 Prompt base para Codex

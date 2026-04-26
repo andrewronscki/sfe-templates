@@ -2,7 +2,7 @@
 
 > **O que é?** Traduz a spec funcional em **como** implementar: contrato, modelo de dados, componentes, integrações.
 > **Adapte as seções** ao padrão arquitetural do seu projeto (MVC, DDD, hexagonal, layered, serverless, etc.).
-> Pré-requisito: [spec funcional](./_TEMPLATE-spec-funcional.md) aprovada.
+> Pré-requisito: [spec funcional](./TEMPLATE-spec-funcional.md) aprovada.
 
 **Spec funcional relacionada**: `./<feature>-funcional.md`
 
@@ -164,4 +164,4 @@ saída:   <resultado>
 
 ---
 
-> **Próximo passo**: com as duas specs prontas, gerar o [Plano de implementação](./_TEMPLATE-plano.md).
+> **Próximo passo**: com as duas specs prontas, gerar o [Plano de implementação](./TEMPLATE-plano.md).

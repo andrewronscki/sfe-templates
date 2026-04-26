@@ -2,7 +2,7 @@
 
 > **O que é?** Passo a passo executável da implementação, baseado nas duas specs.
 > Aqui alguém (humano ou agente IA) sabe **em que ordem** tocar nos arquivos.
-> Pré-requisito: [spec funcional](./_TEMPLATE-spec-funcional.md) e [spec técnica](./_TEMPLATE-spec-tecnica.md) aprovadas.
+> Pré-requisito: [spec funcional](./TEMPLATE-spec-funcional.md) e [spec técnica](./TEMPLATE-spec-tecnica.md) aprovadas.
 
 **Specs relacionadas**:
 - Funcional: `./<feature>-funcional.md`

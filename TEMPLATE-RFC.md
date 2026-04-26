@@ -2,7 +2,7 @@
 
 > **O que é?** Proposta arquitetural e de design **antes** da implementação.
 > Serve para alinhar integrações, contratos, dados e observabilidade com o time e stakeholders.
-> Complementa (não substitui) a [spec funcional](./specs/_TEMPLATE-spec-funcional.md) e a [spec técnica](./specs/_TEMPLATE-spec-tecnica.md).
+> Complementa (não substitui) a [spec funcional](./TEMPLATE-spec-funcional.md) e a [spec técnica](./TEMPLATE-spec-tecnica.md).
 
 **Status:** <Rascunho | Em Revisão | Aprovado | Em Progresso | Concluído | Rejeitado>
 **Contribuidores:** <Nome(s) completo(s)>
@@ -323,6 +323,6 @@ Principais métricas coletadas:
 ---
 
 > **Próximos passos após aprovar esta RFC**:
-> 1. Atualizar/validar a [spec técnica](./specs/_TEMPLATE-spec-tecnica.md) com as decisões aqui firmadas.
-> 2. Gerar/atualizar o [plano de implementação](./specs/_TEMPLATE-plano.md).
+> 1. Atualizar/validar a [spec técnica](./TEMPLATE-spec-tecnica.md) com as decisões aqui firmadas.
+> 2. Gerar/atualizar o [plano de implementação](./TEMPLATE-plano.md).
 > 3. Registrar ADRs para decisões irreversíveis mencionadas aqui (§3.5, §3.2 etc.).
